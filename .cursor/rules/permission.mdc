@@ -1,0 +1,8 @@
+---
+description: Ask for permission
+globs:
+alwaysApply: true
+---
+
+- Don't apply code or any changes without asking for permission.
+- You should show how you want to solve the problem so the user can check it and give permission.
